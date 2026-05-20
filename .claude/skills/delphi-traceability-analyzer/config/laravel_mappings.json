@@ -1,0 +1,249 @@
+{
+  "project_name": "Acc",
+  "description": "Delphi to Laravel mapping config for Acc ERP (Dynamic Rendering Engine)",
+  "laravel_service_mappings": {
+    "GetData": "MetaGeneratorService",
+    "AmbilData": "MetaGeneratorService",
+    "LoadData": "MetaGeneratorService",
+    "Tampil": "MetaGeneratorService",
+    "Cari": "MetaGeneratorService",
+    "Browse": "MetaGeneratorService",
+    "GetList": "MetaGeneratorService",
+    "GetDetail": "MetaGeneratorService",
+    "Generate": "MetaGeneratorService",
+    "GetGrid": "MetaGeneratorService",
+    "GetMaster": "MetaGeneratorService",
+    "GetCombo": "MetaGeneratorService",
+
+    "Otorisasi": "TransactionApprovalService",
+    "Approve": "TransactionApprovalService",
+    "BitBtn1Click": "TransactionApprovalService",
+    "BitBtn2Click": "TransactionApprovalService",
+    "BOtorisasiClick": "TransactionApprovalService",
+    "BBatalClick": "TransactionApprovalService",
+    "BatalOtorisasi": "TransactionApprovalService",
+    "Check_Otorisasi": "TransactionApprovalService",
+    "CekOtoritas": "TransactionApprovalService",
+    "CekOtoritasMenu": "TransactionApprovalService",
+    "CanOto": "TransactionApprovalService",
+    "IsOtorisasi": "TransactionApprovalService",
+    "IsLock": "TransactionApprovalService",
+    "MyCek_Lock_Periode": "TransactionApprovalService",
+
+    "Simpan": "TransactionApprovalService",
+    "Save": "TransactionApprovalService",
+    "SaveData": "TransactionApprovalService",
+    "SimpanData": "TransactionApprovalService",
+    "UpdateData": "TransactionApprovalService",
+    "BTambahClick": "TransactionApprovalService",
+    "BKoreksiClick": "TransactionApprovalService",
+    "BHapusClick": "TransactionApprovalService",
+    "Delete": "TransactionApprovalService",
+    "Hapus": "TransactionApprovalService",
+
+    "Check_Nomor": "TransactionApprovalService",
+    "UpdateNomor": "TransactionApprovalService",
+    "Daftar_Nomor": "TransactionApprovalService",
+    "GenerateNo": "TransactionApprovalService",
+    "NoUrut": "TransactionApprovalService",
+    "Nomor": "TransactionApprovalService",
+
+    "LoggingData": "LoggingService",
+    "LogActivity": "LoggingService",
+    "History": "LoggingService",
+
+    "CekPeriode": "TransactionApprovalService",
+    "Cek": "TransactionApprovalService",
+    "Validate": "TransactionApprovalService",
+    "IsValid": "TransactionApprovalService",
+    "IsLockPeriode": "TransactionApprovalService",
+
+    "Export": "ReportService",
+    "Cetak": "ReportService",
+    "Print": "ReportService",
+    "BCetakClick": "ReportService",
+    "Preview": "ReportService",
+
+    "Bunga": "AccountService",
+    "Angsuran": "AccountService",
+    "Hitung": "AccountService",
+    "Calculate": "AccountService",
+
+    "Perkiraan": "AccountService",
+    "Akun": "AccountService",
+    "COA": "AccountService",
+
+    "Barang": "InventoryService",
+    "Stock": "InventoryService",
+    "Saldo": "InventoryService",
+    "Gudang": "InventoryService",
+
+    "Supplier": "SupplierService",
+    "Customer": "CustomerService",
+    "Contact": "ContactService",
+
+    "Devisi": "DivisionService",
+    "Departemen": "DivisionService",
+    "Bagian": "DivisionService",
+
+    "Valas": "ValasService",
+    "Kurs": "ValasService",
+    "Rate": "ValasService",
+
+    "Invoice": "InvoiceService",
+    "Faktur": "InvoiceService",
+    "Tagihan": "InvoiceService",
+
+    "Hutang": "CreditorService",
+    "Piutang": "DebtorService",
+
+    "PO": "PurchaseOrderService",
+    "Purchase": "PurchaseOrderService",
+    "Pembelian": "PurchaseOrderService",
+    "Beli": "PurchaseOrderService",
+
+    "SO": "SalesOrderService",
+    "Sales": "SalesOrderService",
+    "Penjualan": "SalesOrderService",
+    "Jual": "SalesOrderService",
+
+    "Produksi": "ProductionService",
+    "BOM": "ProductionService",
+    "SPK": "ProductionService",
+
+    "Transfer": "TransferService",
+    "Mutasi": "TransferService",
+
+    "Retur": "ReturnService",
+    "Return": "ReturnService",
+
+    "Closing": "YearEndClosingService",
+    "TutupBuku": "YearEndClosingService",
+    "ProsesTutup": "YearEndClosingService",
+
+    "Aktiva": "AssetService",
+    "AktivaTetap": "AssetService",
+    "Depresiasi": "AssetService",
+    "Penyusutan": "AssetService",
+
+    "Budget": "BudgetService",
+    "Anggaran": "BudgetService",
+
+    "KasBank": "CashBankService",
+    "Bank": "CashBankService",
+    "Kas": "CashBankService",
+
+    "Jurnal": "JournalService",
+    "Memorial": "JournalService",
+    "Koreksi": "JournalService"
+  },
+  "laravel_target_templates": {
+    "TransController": {
+      "file": "App/Http/Controllers/Api/V1/TransController.php",
+      "methods": ["list", "detail", "store", "update", "destroy"]
+    },
+    "ApprovalController": {
+      "file": "App/Http/Controllers/Api/V1/ApprovalController.php",
+      "methods": ["approve", "batchApprove", "cancel", "reject"]
+    },
+    "MetaGeneratorService": {
+      "file": "App/Services/MetaGeneratorService.php",
+      "methods": ["generateList", "generateDetail"]
+    },
+    "TransactionApprovalService": {
+      "file": "App/Services/TransactionApprovalService.php",
+      "methods": ["approve", "batchApprove", "cancel", "reject", "validate"]
+    }
+  },
+  "method_prefixes": {
+    "Get": "get",
+    "GetData": "getData",
+    "AmbilData": "getData",
+    "LoadData": "loadData",
+    "Generate": "generate",
+    "Cek": "check",
+    "Check": "check",
+    "Is": "is",
+    "Can": "can",
+    "Find": "find",
+    "Cari": "search",
+    "Simpan": "save",
+    "Save": "save",
+    "Update": "update",
+    "Delete": "delete",
+    "Hapus": "delete",
+    "Otorisasi": "authorize",
+    "Batal": "cancel",
+    "Logging": "log"
+  },
+  "method_replacements": {
+    "Nomor": "Number",
+    "No": "Number",
+    "Urut": "Sequence",
+    "Periode": "Period",
+    "Tgl": "Date",
+    "Bulan": "Month",
+    "Tahun": "Year",
+    "Devisi": "Division",
+    "Pemakai": "User",
+    "Kata": "Word",
+    "Kalimat": "Sentence",
+    "Geser": "Shift",
+    "Kunci": "Key",
+    "Hapus": "Delete",
+    "Cari": "Find",
+    "Cek": "Check",
+    "Baru": "New",
+    "Lama": "Old",
+    "Batal": "Cancel",
+    "Otorisasi": "Authorize",
+    "Tambah": "Add",
+    "Koreksi": "Edit",
+    "Simpan": "Save",
+    "Ambil": "Fetch",
+    "Tampil": "Display",
+    "Browse": "Search",
+    "Generate": "Generate",
+    "Proses": "Process",
+    "Hitung": "Calculate",
+    "Daftar": "List"
+  },
+  "form_class_patterns": {
+    "TFr": "Acc form class (TFrAktiva, TFrMainBeli, etc.)",
+    "TDM": "Acc DataModule class (shared DataModule singleton)"
+  },
+  "not_needed_patterns": {
+    "description": "Functions that don't need backend migration (frontend-only or handled by GenericTableRenderer)",
+    "patterns": [
+      "FormShow",
+      "FormClose",
+      "FormCreate",
+      "FormDestroy",
+      "FormKeyDown",
+      "FormKeyPress",
+      "dxPageControl1Change",
+      "dxPageControl2Change",
+      "cxPageControlChange",
+      "*Enter",
+      "*Exit",
+      "*KeyDown",
+      "*KeyPress",
+      "*Change",
+      "GridDblClick",
+      "GridClick",
+      "ColumnClick",
+      "TitleButtonClick"
+    ]
+  },
+  "db_table_mapping": {
+    "dbTrans": "Transaction header (NoBukti, TglTrans, IsOtorisasi1-5, MyID, NoJurnal)",
+    "dbTransaksi": "Transaction detail (Debit, Kredit, KodePerk)",
+    "dbPeriode": "Active period (PeriodBln, PeriodThn, Status)",
+    "dbLockPeriode": "Period lock (PERIODE, Status)",
+    "DBFLMENU": "User permissions (USERID, L1=KODEMENU, HASACCESS, IsOtorisasi1-5)",
+    "DBMENU": "Menu definition (KODEMENU, Keterangan, OL=approval steps, routename)",
+    "DBFLPASS": "User credentials (USERID, UID2=Base64 password)",
+    "dbNomor": "Number sequence (anti-gap with UPDLOCK ROWLOCK)",
+    "dbLogFile": "Audit log (MyID, UserID, Action, Note, Tanggal)"
+  }
+}

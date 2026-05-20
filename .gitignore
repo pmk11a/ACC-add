@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright logs
+.playwright-cli/
+
+# bowser-main
+bowser-main/node_modules/
+
+# Screenshots
+screenshots/
+
+# pwt
+pwt/
+
+# qa
+qa/
+
+# justfile - keep but ignore temp files

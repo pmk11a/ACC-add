@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PLAYWRIGHT_MCP_VIEWPORT_SIZE=1440x900 playwright-cli *)",
+      "Bash(playwright-cli *)",
+      "Bash(powershell *)",
+      "Bash(code \"d:\\\\TestLaB\\\\Acc\\\\dashboard.png\")",
+      "Bash(start \"\" \"d:\\\\TestLaB\\\\Acc\\\\dashboard.png\")",
+      "Bash(xargs grep *)",
+      "Bash(.claude/hooks/warn-server-php.sh *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/warn-server-php.sh Edit ${CLAUDE_TOOL_ARGUMENTS}",
+            "if": "Bash(.claude/hooks/warn-server-php.sh Edit *)",
+            "timeout": 5,
+            "statusMessage": "Checking server.php..."
+          }
+        ]
+      },
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/warn-server-php.sh Write ${CLAUDE_TOOL_ARGUMENTS}",
+            "if": "Bash(.claude/hooks/warn-server-php.sh Write *)",
+            "timeout": 5,
+            "statusMessage": "Checking server.php..."
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "frontend-design@claude-plugins-official": true
+  }
+}

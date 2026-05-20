@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --width-16: 4rem;
+  --width-64: 16rem;
+}
